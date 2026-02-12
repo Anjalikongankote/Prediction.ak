@@ -1,0 +1,11 @@
+<!doctype html>
+<html>
+  <body>
+    <h2>Prediction Result</h2>
+    <p>Predicted: {{ 'Pass' if prediction==1 else 'Fail' }}</p>
+    {% if probability %}
+    <p>Pass probability: {{ '%.2f'|format(probability) }}</p>
+    {% endif %}
+    <a href="/">Back</a>
+  </body>
+</html>
